@@ -74,6 +74,13 @@ CREATE TABLE calon_siswa (
 
 ## 6. Implementasi CRUD
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8168b9b1-7a69-4262-903a-bd6bb654b40e" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/81895fc6-fa38-41c6-a517-08fa46645375" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/397b3f40-87e6-4923-8b41-0c99deea45a1" />
+
+
 ### A. Create (Menambahkan Data)
 
 Proses penambahan data dilakukan melalui halaman `form-daftar.php`. Pengguna mengisi nama, alamat, jenis kelamin, agama, dan sekolah asal.
