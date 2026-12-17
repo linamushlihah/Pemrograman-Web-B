@@ -2,6 +2,13 @@
 
 Aplikasi latihan Pemrograman Web berbasis **PHP native + MySQL** dengan fitur CRUD untuk proses Penerimaan Peserta Didik Baru (PPDB).
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d6fb53d7-2907-4684-a190-9d0a30c17ec1" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/49b16e71-ef5a-4210-9bc0-f888fed82590" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b3b62b64-b733-483d-8298-53958e465ac6" />
+
+
 ## 1. Kesesuaian dengan studi kasus blog
 
 Aplikasi ini dibuat mengikuti cakupan yang terlihat pada halaman **“Pemrograman Web - Studi Kasus SMK Nusantara”**:
