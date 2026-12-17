@@ -9,6 +9,9 @@ Aplikasi Penerimaan Peserta Didik Baru (PPDB) berbasis **PHP Native, MySQL, HTML
 - Registrasi akun calon siswa.
 - Login dan logout.
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0dd96f79-fcd9-414a-badf-3a8022b0aea7" />
+
+
 ### Autentikasi dan keamanan akun
 - Registrasi akun calon siswa dengan email unik.
 - Login menggunakan email dan kata sandi.
