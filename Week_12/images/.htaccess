@@ -1,0 +1,4 @@
+# Folder mengikuti struktur latihan, tetapi akses langsung diblokir.
+# Preview foto hanya dilayani melalui view_document.php setelah pemeriksaan login.
+Require all denied
+Options -Indexes
