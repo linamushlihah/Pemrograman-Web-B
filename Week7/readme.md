@@ -1,9 +1,9 @@
 # Praktikum Pemrograman Web 4 — Bootstrap
 
 ## Identitas
-- **Nama:** [Nama Lengkap]
-- **NRP:** [NRP]
-- **Kelas:** [Kelas]
+- **Nama:** Lina Mushlihah
+- **NRP:** 5025251063
+- **Kelas:** A
 
 ## 1. Deskripsi Praktikum
 
@@ -108,16 +108,7 @@ Pada halaman konten, penggunaan `col-md-3` dan `col-md-9` membagi area sidebar d
 
 Sementara itu, halaman login dan register menggunakan `col-lg-6` sehingga kedua bagian ditampilkan berdampingan pada layar besar dan tersusun ke bawah pada layar yang lebih kecil.
 
-## 6. Cara Menjalankan Website
-
-1. Clone atau download repository praktikum.
-2. Buka folder project menggunakan Visual Studio Code.
-3. Pastikan terdapat file `index.html`, `login.html`, dan `register.html`.
-4. Buka file `index.html` menggunakan browser atau extension Live Server.
-5. Untuk melihat halaman login dan register, buka masing-masing file melalui browser.
-6. Pastikan koneksi internet tersedia agar Bootstrap CDN dapat dimuat dengan baik.
-
-## 7. Hasil Praktikum
+## 6. Hasil Praktikum
 
 Hasil dari praktikum ini adalah tiga halaman website yang dibuat menggunakan HTML dan Bootstrap 5.3.3.
 
@@ -129,7 +120,7 @@ Hasil dari praktikum ini adalah tiga halaman website yang dibuat menggunakan HTM
 
 Form login dan register masih berupa tampilan frontend dan belum terhubung dengan database atau sistem autentikasi.
 
-## 8. Kesimpulan
+## 7. Kesimpulan
 
 Melalui praktikum ini, saya mempelajari cara menggunakan Bootstrap untuk membuat tampilan website dengan lebih mudah. Penggunaan Bootstrap membantu dalam mengatur layout, membuat komponen form, tombol, card, serta mengatur responsivitas halaman tanpa harus menulis seluruh styling CSS secara manual.
 
